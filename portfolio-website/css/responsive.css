@@ -1,0 +1,316 @@
+/* ====================================================================
+   responsive.css  --  every @media rule, grouped by breakpoint
+   Loaded AFTER style.css so these rules override the desktop styles.
+   Breakpoints:  900px (tablet landscape / small laptop)
+                 800px (tablet portrait + phones — main mobile switch)
+                 480px (small phones)
+                 hover:none (touch screens)
+   ==================================================================== */
+
+/* ==================================================================
+   TABLET: max-width 900px
+   ================================================================== */
+
+@media (max-width: 900px) {
+  .ic--photo {
+    left: auto;
+    right: 4%;
+  }
+
+  .ic--brand {
+    left: auto;
+    right: 10%;
+  }
+}
+
+/* ==================================================================
+   TABLET PORTRAIT AND MOBILE: max-width 800px
+   ================================================================== */
+
+@media (max-width: 800px) {
+  nav {
+    grid-template-columns: repeat(4,auto);
+    padding: 0 12px;
+    font-size: 13px;
+  }
+
+  .ab,
+  .row {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .abf {
+    grid-template-columns: 1fr 1fr;
+    padding: 30px 20px 50px;
+    gap: 24px;
+  }
+
+  .abf>div:last-child {
+    grid-column: 1/-1;
+  }
+
+  .lc {
+    font-size: clamp(18px,5.4vw,40px);
+    letter-spacing: .18em;
+  }
+
+  .ab {
+    min-height: 0;
+  }
+
+  .btns {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .ic {
+    width: 100px;
+  }
+
+  .vp .cat {
+    grid-template-columns: 1fr;
+  }
+
+  .vp .fc {
+    height: 300px;
+  }
+
+  .vp .fc strong {
+    font-size: 36px;
+  }
+
+  .vp .tb {
+    font-size: 17px;
+  }
+
+  .vp .pj2 {
+    grid-template-columns: 1fr;
+    padding-bottom: 30px;
+  }
+
+  .vp .backl {
+    font-size: 14px;
+    right: 16px;
+    bottom: 50px;
+  }
+
+  .gt {
+    height: 300px;
+  }
+
+  .bbtn {
+    font-size: 13px;
+    padding: 10px 16px;
+  }
+
+  #home {
+    min-height: max(calc(100vh - 68px),880px);
+  }
+
+  .foot {
+    left: 20px;
+    font-size: 19px;
+  }
+
+  .tag {
+    font-size: 15px;
+  }
+
+  #spread {
+    --ph: min(calc(100vh - 330px),calc((100vw - 56px)/1.4148));
+  }
+
+  .vp .pgrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .vp .ofg {
+    grid-template-columns: 1fr;
+  }
+
+  .word {
+    font-size: clamp(30px,10.5vw,118px);
+  }
+
+  #work .ic {
+    font-size: 18px;
+  }
+
+  .vp .cat+.cat {
+    display: none;
+  }
+
+  .vp .cat {
+    gap: 18px;
+    padding: 0 5vw;
+  }
+
+  .vp .fc .ccap {
+    display: block;
+    position: absolute;
+    top: 16px;
+    left: 18px;
+    right: 60px;
+    font: 500 12px/1.4 Catamaran,sans-serif;
+    letter-spacing: .06em;
+    color: var(--red);
+  }
+
+  .vp .fc {
+    height: 260px;
+  }
+
+  .vp .cats {
+    padding: 20px 5vw 60px;
+  }
+
+  .vp .endbar {
+    padding: 36px 5vw 56px;
+  }
+
+  .vp .endbar.ar {
+    padding-right: calc(5vw + 56px);
+  }
+
+  .vp .endbar.tight {
+    padding-top: 20px;
+    padding-bottom: 50px;
+  }
+
+  .vp .bbtn {
+    font-size: 12.5px;
+    padding: 10px 14px;
+    letter-spacing: .03em;
+  }
+
+  .vp .pad {
+    padding: 0 5vw;
+  }
+
+  .vp .pj2 .pl h1 {
+    font-size: clamp(34px,10vw,84px);
+  }
+
+  .vp .ph1 {
+    font-size: clamp(40px,12vw,92px);
+  }
+
+  .vp .pt,
+  .vp .nw {
+    margin-top: 36px;
+  }
+
+  .vp .pj2 .sub {
+    margin-bottom: 34px;
+  }
+
+  .vp .scr {
+    margin: 30px 2vw 26px 0;
+  }
+
+  .vp .pgrid {
+    padding: 0 4vw;
+  }
+
+  nav {
+    grid-template-columns: repeat(5,auto)!important;
+    justify-content: space-between;
+    padding: 0 10px!important;
+    font-size: 11px!important;
+    letter-spacing: .03em;
+  }
+
+  #home .tag {
+    font-size: 14px;
+    padding: 3px 8px;
+  }
+
+  .vp .bricks-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .vp h1.t-category--photo {
+    font-size: clamp(36px,11.5vw,128px);
+  }
+
+  .ic--xyz {
+    left: 8%;
+    top: 9%;
+  }
+
+  .ic--brand {
+    left: auto;
+    right: 6%;
+    top: 9%;
+  }
+
+  .ic--about {
+    left: 50%;
+    margin-left: -46px;
+    top: 30%;
+  }
+
+  .ic--fashion {
+    left: 6%;
+    top: 44%;
+  }
+
+  .ic--social {
+    left: 36%;
+    top: 68%;
+  }
+
+  .ic--photo {
+    left: auto;
+    right: 6%;
+    top: 50%;
+  }
+
+  #home .tag--branding {
+    right: 2%;
+    top: 36%;
+  }
+
+  #home .tag--social-media {
+    left: 2%;
+    top: 36%;
+  }
+
+  #home .tag--posters {
+    left: 5%;
+    top: auto;
+    bottom: 150px;
+  }
+
+  #home .tag--story {
+    right: 4%;
+    top: auto;
+    bottom: 150px;
+  }
+}
+
+/* ==================================================================
+   SMALL PHONES: max-width 480px
+   ================================================================== */
+
+@media (max-width: 480px) {
+  .vp .pgrid {
+    gap: 12px;
+  }
+
+  .vp .tb {
+    padding: 16px 18px;
+  }
+}
+
+/* ==================================================================
+   TOUCH DEVICES (no hover)
+   ================================================================== */
+
+@media (hover: none) {
+  .vp .fc:hover {
+    transform: none;
+  }
+}
+
